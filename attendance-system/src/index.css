@@ -1,0 +1,8 @@
+body { font-family: Inter, system-ui, Arial; background: linear-gradient(120deg,#f0f4ff,#fff); margin:0; padding:0; }
+.auth-container { display:flex; height:100vh; align-items:center; justify-content:center; }
+.card { background:white; padding:20px; border-radius:12px; box-shadow:0 6px 20px rgba(20,20,50,0.08); width: 420px; }
+.auth-container .card input, .card input { display:block; width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #e3e8ff; }
+button { padding:10px 16px; border-radius:8px; border:none; background: linear-gradient(90deg,#6f9cff,#7ae0b8); color:white; cursor:pointer; }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:10px 20px; background:#fff; box-shadow: 0 2px 10px rgba(0,0,0,0.04); }
+.dashboard main { padding:20px; }
+.flex { display:flex; gap:20px; align-items:flex-start; }
